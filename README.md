@@ -22,6 +22,12 @@ bun run build
 
 The generated `preview.html` is intentionally ignored; edit `src/preview.html` and `src/main.ts` instead.
 
+## 致谢
+
+本扩展没有引入第三方代码，实现由本项目自己完成；表达式求值与稿纸排版由本项目自己实现。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
